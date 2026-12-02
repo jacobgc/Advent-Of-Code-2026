@@ -2,12 +2,12 @@ advent_of_code::solution!(2);
 
 pub fn part_one(input: &str) -> Option<u64> {
     println!("Test Input: {}", input);
-    let path = vec!['r', 'o', 'y', 'g', 'b', 'v', 'r', 'y', 'o', 'g', 'b', 'v'];
+    let path = vec!['r', 'o', 'y', 'g', 'b', 'v', 'r', 'o', 'y', 'g', 'b', 'v'];
     let mut total_length = 0;
 
     let mut start_block = 'r';
 
-    let commands: Vec<char> = input.chars().collect();
+    let commands: Vec<char> = input.trim().chars().collect();
     for ele in commands {
         let mut iter = path.iter();
         if iter.position(|&c| c == start_block).is_some() {
